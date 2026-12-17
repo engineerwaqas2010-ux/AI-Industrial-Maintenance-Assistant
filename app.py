@@ -79,7 +79,7 @@ EQUIPMENT_TYPES = [
     "Other",
 ]
 
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_MODEL = "openai/gpt-oss-120b"
 MAX_FILE_MB = 25
 MAX_TOTAL_MB = 75
 DEFAULT_CHUNK_SIZE = 900
